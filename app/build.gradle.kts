@@ -7,11 +7,11 @@ plugins {
 
 android {
     namespace = "com.perrillostv.app"
-    compileSdk = 35
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.perrillostv.app"
-        minSdk = 23
+        minSdk = 19
         targetSdk = 35
         versionCode = 1
         versionName = "1.0.0"
