@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Perrillos TV</string>
+    <string name="brand_tagline">Buenas historias también ladran</string>
+
+    <string name="nav_home">Inicio</string>
+    <string name="nav_live">TV en vivo</string>
+    <string name="nav_movies">Películas</string>
+    <string name="nav_series">Series</string>
+    <string name="nav_settings">Configuración</string>
+    <string name="kids_badge">Infantil</string>
+
+    <string name="action_play">Reproducir</string>
+    <string name="action_info">Más info</string>
+    <string name="action_retry">Reintentar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_add">Agregar</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_back">Atrás</string>
+    <string name="action_continue">Continuar</string>
+    <string name="action_change">Cambiar</string>
+    <string name="loading">Cargando…</string>
+    <string name="error_generic">Algo salió mal. Inténtalo de nuevo.</string>
+    <string name="error_network">No se pudo conectar con el servidor.</string>
+
+    <string name="login_title">Bienvenido a Perrillos TV</string>
+    <string name="login_subtitle">Conecta tu lista Xtream Codes para empezar</string>
+    <string name="login_server">URL del servidor</string>
+    <string name="login_server_hint">http://servidor.com:8080</string>
+    <string name="login_user">Usuario</string>
+    <string name="login_pass">Contraseña</string>
+    <string name="login_list_name">Nombre de la lista (opcional)</string>
+    <string name="login_list_name_hint">Mi lista</string>
+    <string name="login_button">Conectar</string>
+    <string name="login_validating">Validando…</string>
+    <string name="login_error_fields">Completa el servidor, usuario y contraseña.</string>
+    <string name="login_error_credentials">Credenciales inválidas o servidor no disponible.</string>
+    <string name="login_secure">Tu contraseña se guarda solo en este dispositivo.</string>
+
+    <string name="profiles_title">¿Quién está viendo?</string>
+    <string name="profiles_subtitle">Elige un perfil o crea uno nuevo</string>
+    <string name="profile_add">Crear perfil</string>
+    <string name="profile_new">Nuevo perfil</string>
+    <string name="profile_name">Nombre</string>
+    <string name="profile_name_hint">Nombre del perfil</string>
+    <string name="profile_kids">Modo niños</string>
+    <string name="profile_kids_desc">Solo contenido infantil y apto para niños</string>
+    <string name="profile_color">Color de avatar</string>
+    <string name="profile_delete_confirm">¿Eliminar este perfil? Su historial y favoritos se perderán.</string>
+    <string name="profile_limit">Ya tienes los 3 perfiles permitidos.</string>
+    <string name="profile_save">Guardar perfil</string>
+    <string name="profile_edit">Editar perfil</string>
+    <string name="profiles_switch">Cambiar de perfil</string>
+    <string name="select_profile">Elegir perfil</string>
+
+    <string name="home_continue">Continuar viendo</string>
+    <string name="home_new">Recién añadidos</string>
+    <string name="home_top_movies">Top películas</string>
+    <string name="home_top_series">Top series</string>
+    <string name="home_featured">Nuevo en Perrillos TV</string>
+    <string name="home_empty">Tu lista está vacía o el servidor no devolvió contenido.</string>
+
+    <string name="live_channels">Canales</string>
+    <string name="live_categories">Categorías</string>
+    <string name="live_favorites">Favoritos</string>
+    <string name="live_all">Todos</string>
+    <string name="live_no_epg">Sin guía</string>
+    <string name="live_no_favorites">Todavía no tienes canales favoritos.</string>
+    <string name="live_play_pause">Reproducir/Pausar</string>
+    <string name="live_next">Siguiente canal</string>
+    <string name="live_prev">Canal anterior</string>
+    <string name="live_fav_add">Añadir a favoritos</string>
+    <string name="live_fav_remove">Quitar de favoritos</string>
+    <string name="live_error_playback">No se pudo reproducir este canal.</string>
+    <string name="live_retry">Reconectar</string>
+    <string name="live_open_menu">Abrir canales</string>
+    <string name="live_close_menu">Cerrar canales</string>
+
+    <string name="movies_title">Películas</string>
+    <string name="series_title">Series</string>
+    <string name="catalog_platforms">Por plataforma</string>
+    <string name="catalog_categories">Por categoría</string>
+    <string name="catalog_empty">No hay títulos disponibles con este filtro.</string>
+
+    <string name="detail_play">Reproducir</string>
+    <string name="detail_synopsis">Sinopsis</string>
+    <string name="detail_seasons">Temporadas</string>
+    <string name="detail_episodes">Episodios</string>
+    <string name="detail_season">Temporada %1$d</string>
+    <string name="detail_episode">Episodio %1$d</string>
+    <string name="detail_rating">Calificación</string>
+    <string name="detail_year">Año</string>
+    <string name="detail_duration">Duración</string>
+    <string name="detail_fav_add">Añadir a favoritos</string>
+    <string name="detail_fav_remove">En favoritos</string>
+    <string name="detail_cast">Reparto</string>
+    <string name="detail_genre">Género</string>
+    <string name="detail_no_plot">Sin sinopsis disponible.</string>
+    <string name="detail_min">min</string>
+    <string name="detail_watch_now">Ver ahora</string>
+
+    <string name="settings_title">Configuración</string>
+    <string name="settings_account">Cuenta Xtream</string>
+    <string name="settings_server">Servidor</string>
+    <string name="settings_user">Usuario</string>
+    <string name="settings_list">Lista</string>
+    <string name="settings_change_profile">Cambiar de perfil</string>
+    <string name="settings_logout">Cerrar sesión</string>
+    <string name="settings_logout_confirm">¿Quieres cerrar la sesión y volver al inicio?</string>
+    <string name="settings_appearance">Apariencia</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_dark">Oscuro</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_language">Idioma de la interfaz</string>
+    <string name="settings_parental">Control parental</string>
+    <string name="settings_pin_desc">Se pedirá un PIN de 4 dígitos para salir del Modo Niños o abrir Configuración.</string>
+    <string name="settings_pin_configure">Configurar PIN</string>
+    <string name="settings_pin_change">Cambiar PIN</string>
+    <string name="settings_pin_active">PIN activo</string>
+    <string name="settings_pin_inactive">Sin PIN</string>
+    <string name="settings_pin_required">Se requiere PIN</string>
+    <string name="settings_pin_required_desc">Introduce tu PIN de 4 dígitos para continuar.</string>
+    <string name="settings_pin_set_title">Crear PIN parental</string>
+    <string name="settings_pin_new">Nuevo PIN (4 dígitos)</string>
+    <string name="settings_pin_confirm">Confirmar PIN</string>
+    <string name="settings_pin_mismatch">Los PIN no coinciden.</string>
+    <string name="settings_pin_wrong">PIN incorrecto.</string>
+    <string name="settings_pin_saved">PIN actualizado.</string>
+    <string name="settings_pin_remove">Quitar PIN</string>
+    <string name="settings_profiles">Perfiles</string>
+    <string name="settings_edit_profiles">Editar perfiles</string>
+    <string name="settings_profile_kids_note">Este perfil está en Modo Niños.</string>
+    <string name="settings_profiles_limit">Límite de 3 perfiles alcanzado</string>
+    <string name="settings_update">Actualizaciones</string>
+    <string name="settings_update_current">Versión actual: %1$s</string>
+    <string name="settings_update_check">Buscar actualización</string>
+    <string name="settings_update_checking">Buscando…</string>
+    <string name="settings_update_latest">Ya tienes la última versión.</string>
+    <string name="settings_update_available">Nueva versión %1$s disponible</string>
+    <string name="settings_update_download">Descargar APK</string>
+    <string name="settings_update_downloading">Descargando… %1$d%%</string>
+    <string name="settings_update_ready">Descarga lista. Abre el instalador para actualizar.</string>
+    <string name="settings_update_install">Instalar actualización</string>
+    <string name="settings_update_error">No se pudo consultar o descargar la actualización.</string>
+    <string name="settings_ota_note">La actualización se descarga dentro de la app y se abre el instalador de Android.</string>
+    <string name="settings_apk_permission">Permite instalar apps desde Perrillos TV y vuelve a pulsar Instalar.</string>
+    <string name="settings_about">Acerca de</string>
+    <string name="settings_version">Perrillos TV %1$s</string>
+
+    <string name="update_changelog">Novedades</string>
+    <string name="update_available_title">Actualización disponible</string>
+
+    <string name="language_es">Español</string>
+    <string name="language_en">English</string>
+    <string name="language_pt">Português</string>
+
+    <string name="pin_title">PIN parental</string>
+    <string name="pin_subtitle">Introduce tu PIN de 4 dígitos</string>
+    <string name="pin_wrong">PIN incorrecto</string>
+
+    <string name="playback_error">Error de reproducción</string>
+    <string name="playback_retry">Reintentando…</string>
+    <string name="player_back">Volver</string>
+</resources>
